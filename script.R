@@ -6,6 +6,8 @@ library( dplyr )
 library( nnet )
 library( caret )
 
+# url = "https://allisonhorst.github.io/palmerpenguins/"
+
 data( "penguins" )
 summary( penguins )
 names( penguins )
